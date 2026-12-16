@@ -1,15 +1,15 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-  <img src="assets/header.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 8 hackathon podiums and awards, BMW Group placement, 1st of 30 in cohort." />
+  <img src="assets/header.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 8 hackathon podiums and awards." />
 </picture>
 
-<p align="center"><samp>
-<a href="https://ibad-portfolio-three.vercel.app">portfolio</a> &nbsp;·&nbsp;
-<a href="https://linkedin.com/in/ibad-ullah-zuberi">linkedin</a> &nbsp;·&nbsp;
-<a href="https://x.com/Ibad_10_">x</a>
-</samp></p>
+<p align="center">
+<a href="https://ibad-portfolio-three.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/ibad-ullah-zuberi"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/Ibad_10_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
-Final-year Computer Systems Engineering student at Brunel, London. I like software that meets the physical world: at BMW I programmed PLCs that move material, and my final-year project plans delivery routes for BMW Hams Hall.
+Final-year Computer Systems Engineering student at Brunel, London. I like software that meets the physical world, from AI agents to microcontrollers.
 
 ### Selected work
 

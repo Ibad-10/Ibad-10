@@ -5,7 +5,7 @@
 
 <p align="center">
 <a href="https://ibad-portfolio-three.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/ibad-ullah-zuberi"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/ibad-ullah-zuberi"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/Ibad_10_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -58,7 +58,38 @@ Chores and pocket money for families.<br/>
 
 ### Toolbox
 
-<samp>Python · TypeScript · C/C++ · Next.js · FastAPI · Supabase · Arduino · Raspberry Pi · Verilog · Siemens TIA Portal</samp>
+<sub>Tap a group to open it.</sub>
+
+<details open>
+<summary><b>Web and apps</b></summary>
+<br/>
+<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Tailwind</kbd> <kbd>Node.js</kbd> <kbd>FastAPI</kbd> <kbd>Supabase</kbd> <kbd>PostgreSQL</kbd> <kbd>MongoDB</kbd> <kbd>Clerk</kbd> <kbd>Resend</kbd> <kbd>Vercel</kbd>
+</details>
+<details>
+<summary><b>AI and agents</b></summary>
+<br/>
+<kbd>Python</kbd> <kbd>LangChain</kbd> <kbd>LangGraph</kbd> <kbd>Gemini</kbd> <kbd>Microsoft Copilot</kbd> <kbd>Power Automate</kbd>
+</details>
+<details>
+<summary><b>Languages</b></summary>
+<br/>
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>C++</kbd> <kbd>Java</kbd> <kbd>Rust</kbd> <kbd>Solidity</kbd> <kbd>SQL</kbd> <kbd>MATLAB</kbd> <kbd>PIC assembly</kbd>
+</details>
+<details>
+<summary><b>Embedded and electronics</b></summary>
+<br/>
+<kbd>Arduino</kbd> <kbd>Raspberry Pi</kbd> <kbd>Pi Pico</kbd> <kbd>PIC16F18877</kbd> <kbd>XC8</kbd> <kbd>Verilog</kbd> <kbd>Quartus</kbd> <kbd>MPLAB X</kbd> <kbd>PSPICE/OrCAD</kbd> <kbd>Fusion 360</kbd>
+</details>
+<details>
+<summary><b>Controls and industrial</b></summary>
+<br/>
+<kbd>Siemens TIA Portal</kbd> <kbd>WAGO e!COCKPIT</kbd> <kbd>PLC ladder logic</kbd> <kbd>LabVIEW</kbd> <kbd>Oracle APEX</kbd> <kbd>SAP Analytics Cloud</kbd>
+</details>
+<details>
+<summary><b>Cloud, tools and 3D</b></summary>
+<br/>
+<kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Linux</kbd> <kbd>Azure</kbd> <kbd>Jira</kbd> <kbd>VS Code</kbd> <kbd>Blender</kbd> <kbd>Three.js</kbd>
+</details>
 
 ### On GitHub
 

@@ -1,4 +1,7 @@
-<img src="assets/header.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 6 hackathon wins, BMW Group placement, 1st of 30 in cohort." />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
+  <img src="assets/header.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 8 hackathon podiums and awards, BMW Group placement, 1st of 30 in cohort." />
+</picture>
 
 <p align="center"><samp>
 <a href="https://ibad-portfolio-three.vercel.app">portfolio</a> &nbsp;·&nbsp;
@@ -57,9 +60,11 @@ Chores and pocket money for families.<br/>
 
 <samp>Python · TypeScript · C/C++ · Next.js · FastAPI · Supabase · Arduino · Raspberry Pi · Verilog · Siemens TIA Portal</samp>
 
-### Game over? Not yet.
+### On GitHub
 
-<sub>My last year of GitHub contributions, played as Pac-Man. Rebuilt every night.</sub>
+<sub>My last 12 months on GitHub, then the same graph played as Pac-Man. Rebuilt every night.</sub>
+
+<p align="center"><img width="440" alt="GitHub contributions, active days and longest streak for the last 12 months" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/stats.svg" /></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph-dark.svg" />

@@ -60,7 +60,21 @@ Chores and pocket money for families.<br/>
 
 <sub>Tap a group to open it.</sub>
 
-<details open>
+<details>
+<summary><b>Top 10</b></summary>
+<br/>
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-000000?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</details>
+<details>
 <summary><b>Web and apps</b></summary>
 <br/>
 <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Tailwind</kbd> <kbd>Node.js</kbd> <kbd>FastAPI</kbd> <kbd>Supabase</kbd> <kbd>PostgreSQL</kbd> <kbd>MongoDB</kbd> <kbd>Clerk</kbd> <kbd>Resend</kbd> <kbd>Vercel</kbd>

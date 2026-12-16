@@ -11,11 +11,9 @@ jobs:
   pacman:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
-      - run: python3 .github/scripts/bw.py
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

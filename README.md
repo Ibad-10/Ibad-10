@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-  <img src="assets/header.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 8 hackathon podiums and awards." />
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-v2.svg" />
+  <img src="assets/banner-v2.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 8 hackathon podiums and awards." />
 </picture>
 
 <p align="center">

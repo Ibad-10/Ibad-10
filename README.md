@@ -1,13 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f2027,50:203a43,100:2c5364&text=Ibad%20Ullah%20Zuberi&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Computer%20Systems%20Engineering%20%C2%B7%20Brunel%20University%20London&descAlignY=60&descSize=16" width="100%" alt="Ibad Ullah Zuberi" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=160&color=000000&text=Ibad%20Ullah%20Zuberi&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Computer%20Systems%20Engineering%20%C2%B7%20Brunel%20University%20London&descAlignY=60&descSize=16" width="100%" alt="Ibad Ullah Zuberi" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=620&lines=5+hackathon+wins;Final-year+project+with+BMW+Group;Full-stack+apps+with+Next.js+%2B+Supabase;Embedded+C%2C+assembly+and+Verilog;Blender+scenes+built+from+Python" alt="5 hackathon wins. Final-year project with BMW Group. Full-stack apps with Next.js and Supabase. Embedded C, assembly and Verilog. Blender scenes built from Python." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=888888&center=true&vCenter=true&width=620&lines=6+hackathon+wins;Final-year+project+with+BMW+Group;Full-stack+apps+with+Next.js+%2B+Supabase;Embedded+C%2C+assembly+and+Verilog;Blender+scenes+built+from+Python" alt="6 hackathon wins. Final-year project with BMW Group. Full-stack apps with Next.js and Supabase. Embedded C, assembly and Verilog. Blender scenes built from Python." />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ibad-ullah-zuberi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/ibad-ullah-zuberi"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/Ibad_10_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://ibad-portfolio-three.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ibad-portfolio-three.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ## About me
@@ -17,76 +17,46 @@ I'm a final-year Computer Systems Engineering student at Brunel University Londo
 - **BMW Group placement (finished Sep 2026):** Logistics Planning Intern, Controls & Automation, Jul 2025 - Sep 2026. Programmed PLC ladder logic in Siemens TIA Portal and WAGO e!COCKPIT for automated material flow.
 - **Final-year project:** at Brunel, with BMW. An AI model that sequences delivery routes at BMW Hams Hall to cut loading time and raise pallets per trip.
 - **Before:** Data Analyst at **EY** (SAP Analytics Cloud) and Web Developer at **Cloud Nebula Enterprises** (Python, Dash).
-- **On the side:** shipping [Pegboard](https://getpegboard.co.uk) and building animated scenes in Blender with Python.
+- **On the side:** building animated scenes in Blender with Python.
 
-## Hackathons
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph.svg" />
+    <img width="100%" alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph.svg" />
+  </picture>
+</p>
 
-**5 hackathon wins.**
+## Hackathons · 6 wins
 
-| Result | Event | Date | Project | Links |
-|---|---|---|---|---|
-| 🥇 1st | Grok Bot Real Estate Hackathon, London | Nov 2026 | Canary, a loan early-warning desk that forecasts property-loan covenants (ICR, LTV). Solo. | [Live](https://canary-eight-murex.vercel.app) · [Code](https://github.com/Ibad-10/canary) |
-| 🥈 2nd | The PROBLEM day, London | 31 Oct 2026 | Passage, an export-compliance desk for defence and dual-use goods. Team. | [Live](https://passage-gamma.vercel.app) · [Code](https://github.com/Ibad-10/passage) |
-| 🏆 Best Use Case of Banyan Sapling | Mubit Night Shift, London | Oct 2026 | ChainSentinel, on-chain AML triage. Team. | [Live](https://chainsentinel-nine.vercel.app) · [Code](https://github.com/Ibad-10/Chainsentinel) |
-| 🥇 1st | Brunel Hack 25, Radix bounty | Jul 2025 | StreamFlow, creator tipping on the Radix blockchain. | [Code](https://github.com/Sahid-m/radix-hack) |
-| 🥉 3rd | Brunel Hack 25, Luffa/Endless bounty | Jul 2025 | LuffaBot, a LangGraph agent that runs group votes and generates images from chat. | [Code](https://github.com/Sahid-m/luffa-ai-bot) |
-| 🥇 1st | Encode AI London Hackathon | Apr 2025 | Hack the Wallet, main track plus two sponsor bounties. Talk an AI into returning locked crypto on Starknet. | [Code](https://github.com/Sahid-m/HackTheWallet) |
-| 🥉 3rd | Royal Hackaway v8, Verdn track | Feb 2025 | Foodo-Baggins, a meal-photo nutrition tracker. | [Code](https://github.com/Sahid-m/foodo_baggins) |
+| Project | What it does | Result | Links |
+|---|---|---|---|
+| **Canary** | Flags property loans likely to breach their terms. Solo. | 🥇 Grok Bot Real Estate, Nov 2026 | [Live](https://canary-eight-murex.vercel.app) · [Code](https://github.com/Ibad-10/canary) · [Demo](https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4) |
+| **Passage** | Export checks for defence and dual-use goods. | 🥈 The PROBLEM day, Oct 2026 | [Live](https://passage-gamma.vercel.app) · [Code](https://github.com/Ibad-10/passage) |
+| **ChainSentinel** | Traces a crypto wallet and flags money laundering. | 🏆 Best Use of Banyan Sapling, Mubit Night Shift, Oct 2026 | [Live](https://chainsentinel-nine.vercel.app) · [Code](https://github.com/Ibad-10/Chainsentinel) · [Demo](https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4) |
+| **StreamFlow** | Creator tipping on the Radix blockchain. | 🥇 Brunel Hack 25, Radix, Jul 2025 | [Code](https://github.com/Sahid-m/radix-hack) |
+| **LuffaBot** | Chat agent that runs group votes and makes images. | 🥉 Brunel Hack 25, Luffa, Jul 2025 | [Code](https://github.com/Sahid-m/luffa-ai-bot) |
+| **Hack the Wallet** | Talk an AI into returning locked crypto. | 🥇 Encode AI London, Apr 2025 | [Code](https://github.com/Sahid-m/HackTheWallet) |
+| **Foodo-Baggins** | Tracks nutrition from meal photos. | 🥉 Royal Hackaway v8, Feb 2025 | [Code](https://github.com/Sahid-m/foodo_baggins) |
+| **Quickie** | Team project. | 🥉 Alfred | Private repo |
 
-## Featured work
+## Also built
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ibad-10/canary">Canary</a></h3>
-      Forecasts property-loan covenants (ICR and LTV) from building data and ranks loans for review. 1st place, solo, at the Grok Bot Real Estate Hackathon, Nov 2026. <a href="https://canary-eight-murex.vercel.app">Try it</a>.<br/><br/>
-      <a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><img src="assets/canary-desk.jpg" width="100%" alt="Canary desk ranking loans by breach risk, with forecast charts for the loans that need attention" /></a><br/>
-      <a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><strong>Watch the demo</strong></a><br/><br/>
-      <img src="https://skillicons.dev/icons?i=py,fastapi,nextjs,ts,tailwind,supabase" alt="Python, FastAPI, Next.js, TypeScript, Tailwind, Supabase" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ibad-10/Chainsentinel">ChainSentinel</a></h3>
-      Paste any Ethereum or Bitcoin wallet. It maps where the money went, runs 8 laundering checks, then Banyan Sapling judges it against an AML policy and returns FLAG, REVIEW or CLEAR. Won Best Use Case of Banyan Sapling at Mubit Night Shift, London, Oct 2026. <a href="https://chainsentinel-nine.vercel.app">Try it</a>.<br/><br/>
-      <a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><img src="assets/chainsentinel-demo.gif" width="100%" alt="ChainSentinel demo: money-flow graph of an exploiter wallet and a FLAG verdict" /></a><br/>
-      <a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><strong>Watch the demo</strong></a><br/><br/>
-      <img src="https://skillicons.dev/icons?i=py,fastapi,html,css,js,vercel" alt="Python, FastAPI, HTML, CSS, JavaScript, Vercel" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ibad-10/passage">Passage</a></h3>
-      An export-compliance desk for defence and dual-use goods. AI suggests, an expert signs, and every step is on the record. 2nd place at The PROBLEM day, 31 Oct 2026. <a href="https://passage-gamma.vercel.app">Try it</a>.<br/><br/>
-      <a href="https://passage-gamma.vercel.app"><img src="assets/passage-case.jpg" width="100%" alt="Passage case: a defence shipment in sanctions review, on the route from intake to licence" /></a><br/><br/>
-      <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase,vercel" alt="Next.js, TypeScript, Tailwind, Supabase, Vercel" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>Embedded &amp; digital systems</h3>
-      PIC16F18877 in assembly and XC8 C (multiplexed 7-segment, HD44780 LCD, ADC). A Verilog pulse generator on a MAX7000 CPLD. A Raspberry Pi Pico weather station with a REST API. An Arduino object-retrieval robot with 95% accuracy.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=c,arduino,raspberrypi,py" alt="C, Arduino, Raspberry Pi, Python" />
-    </td>
-  </tr>
-</table>
+- **[Pegboard](https://getpegboard.co.uk)**: family chore and pocket-money app, live in production.
+- **[Hookline](https://github.com/Ibad-10/hookline)**: voice practice app for spotting scams.
+- **Embedded and digital:** PIC16F18877 (assembly and XC8 C), Verilog on a CPLD, a Raspberry Pi Pico weather station and an Arduino retrieval robot.
 
 ## Tech stack
 
 **Web & apps**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,fastapi,supabase,mongodb,postgres,vercel" alt="Web stack" />
+TypeScript · JavaScript · React · Next.js · Tailwind · Node.js · FastAPI · Supabase · MongoDB · PostgreSQL · Vercel
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,c,cpp,rust,java,solidity,matlab" alt="Languages" />
+Python · C · C++ · Rust · Java · Solidity · MATLAB
 
 **Hardware, 3D & tools**<br/>
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,blender,threejs,git,github,linux,vscode" alt="Hardware and tools" />
+Arduino · Raspberry Pi · Blender · Three.js · Git · GitHub · Linux · VS Code
 
 **Controls & industrial:** Siemens TIA Portal V17 · WAGO e!COCKPIT · PLC ladder logic · LabVIEW · Verilog HDL · Quartus · MPLAB X · Fusion 360 · PSPICE/OrCAD · Oracle APEX · SAP
 
-## GitHub
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ibad-10&theme=tokyonight" height="165" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ibad-10&theme=tokyonight" height="165" alt="Top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=Ibad-10&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=footer&color=000000" width="100%" alt="" />

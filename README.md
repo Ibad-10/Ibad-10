@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-v2.svg" />
-  <img src="assets/banner-v2.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 8 hackathon podiums and awards." />
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-v3.svg" />
+  <img src="assets/banner-v3.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 9 hackathon podiums and awards." />
 </picture>
 
 <p align="center">
@@ -53,6 +53,7 @@ Chores and pocket money for families.<br/>
 - 🥉 [LuffaBot](https://github.com/Sahid-m/luffa-ai-bot): chat agent for group votes and images (Brunel Hack 25)
 - 🥉 [Foodo-Baggins](https://github.com/Sahid-m/foodo_baggins): nutrition from meal photos (Royal Hackaway v8)
 - 🥉 Quickie: team project at Alfred (private repo)
+- 🏆 Morale track winner at a hackathon in December 2026
 
 </details>
 

@@ -38,16 +38,15 @@
 <br/>
 
 <p align="center">
-<a href="https://github.com/Ibad-10/canary"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-0.svg" /><img src="assets/ui/w-0.svg" width="100%" alt="1st: Canary, Spots property loans about to breach. Grok Bot Real Estate Nov 2026" /></picture></a>
-<a href="https://github.com/Ibad-10/freeze-frame"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-1.svg" /><img src="assets/ui/w-1.svg" width="100%" alt="1st: Freeze Frame, Explains football moments mid-match. Cottage Clásico, Mistral track Dec 2026" /></picture></a>
-<a href="https://github.com/Ibad-10/Chainsentinel"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-2.svg" /><img src="assets/ui/w-2.svg" width="100%" alt="Award: ChainSentinel, Flags money laundering in crypto wallets. Mubit Night Shift Oct 2026" /></picture></a>
-<a href="https://github.com/Sahid-m/radix-hack"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-3.svg" /><img src="assets/ui/w-3.svg" width="100%" alt="1st: StreamFlow, Tip creators on the Radix network. Brunel Hack 25, Radix Jul 2025" /></picture></a>
-<a href="https://github.com/Sahid-m/HackTheWallet"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-4.svg" /><img src="assets/ui/w-4.svg" width="100%" alt="1st: Hack the Wallet, Talk an AI into releasing locked crypto. Encode AI London Apr 2025" /></picture></a>
-<a href="https://github.com/Ibad-10/passage"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-5.svg" /><img src="assets/ui/w-5.svg" width="100%" alt="2nd: Passage, Export checks for defence goods. The PROBLEM day Oct 2026" /></picture></a>
-<a href="https://github.com/Sahid-m/luffa-ai-bot"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-6.svg" /><img src="assets/ui/w-6.svg" width="100%" alt="3rd: LuffaBot, Chat agent for group votes and images. Brunel Hack 25, Luffa Jul 2025" /></picture></a>
-<a href="https://github.com/Sahid-m/foodo_baggins"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-7.svg" /><img src="assets/ui/w-7.svg" width="100%" alt="3rd: Foodo-Baggins, Nutrition facts from a meal photo. Royal Hackaway v8 Feb 2025" /></picture></a>
-<picture><source media="(max-width: 600px)" srcset="assets/ui/wm-8.svg" /><img src="assets/ui/w-8.svg" width="100%" alt="3rd: Quickie, Team project, private repo. Alfred " /></picture>
-<a href="https://getpegboard.co.uk"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm-9.svg" /><img src="assets/ui/w-9.svg" width="100%" alt="Live: Pegboard, Chores and pocket money for families. In production " /></picture></a>
+<a href="https://github.com/Ibad-10/freeze-frame"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-0.svg" /><img src="assets/ui/w2-0.svg" width="100%" alt="1st: Freeze Frame, Explains football moments mid-match. Cottage Clásico, Mistral track, Dec 2026" /></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-1.svg" /><img src="assets/ui/w2-1.svg" width="100%" alt="3rd: Quickie, Team project, private repo. ALFRD Hackathon, Dec 2026" /></picture>
+<a href="https://github.com/Ibad-10/canary"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-2.svg" /><img src="assets/ui/w2-2.svg" width="100%" alt="1st: Canary, Spots property loans about to breach. Grok Bot Real Estate, Nov 2026" /></picture></a>
+<a href="https://github.com/Ibad-10/passage"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-3.svg" /><img src="assets/ui/w2-3.svg" width="100%" alt="2nd: Passage, Export checks for defence goods. The PROBLEM day, Oct 2026" /></picture></a>
+<a href="https://github.com/Ibad-10/Chainsentinel"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-4.svg" /><img src="assets/ui/w2-4.svg" width="100%" alt="Award: ChainSentinel, Flags money laundering in crypto wallets. Mubit Night Shift, Oct 2026" /></picture></a>
+<a href="https://github.com/Sahid-m/radix-hack"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-5.svg" /><img src="assets/ui/w2-5.svg" width="100%" alt="1st: StreamFlow, Tip creators on the Radix network. Brunel Hack 25, Radix, Jul 2025" /></picture></a>
+<a href="https://github.com/Sahid-m/luffa-ai-bot"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-6.svg" /><img src="assets/ui/w2-6.svg" width="100%" alt="3rd: LuffaBot, Chat agent for group votes and images. Brunel Hack 25, Luffa, Jul 2025" /></picture></a>
+<a href="https://github.com/Sahid-m/HackTheWallet"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-7.svg" /><img src="assets/ui/w2-7.svg" width="100%" alt="1st: Hack the Wallet, Talk an AI into releasing locked crypto. Encode AI London, Apr 2025" /></picture></a>
+<a href="https://github.com/Sahid-m/foodo_baggins"><picture><source media="(max-width: 600px)" srcset="assets/ui/wm2-8.svg" /><img src="assets/ui/w2-8.svg" width="100%" alt="3rd: Foodo-Baggins, Nutrition facts from a meal photo. Royal Hackaway v8, Feb 2025" /></picture></a>
 </p>
 
 </details>

@@ -20,7 +20,7 @@
 
 <p align="center">
 <a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><img src="assets/cards/canary.webp" width="372" alt="Canary: spots property loans about to breach. Watch the demo" /></a>
-<a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><img src="assets/cards/freeze-frame.webp" width="372" alt="Freeze Frame: explains football moments mid-match. Watch the demo" /></a>
+<a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><img src="assets/cards/freeze-frame-v2.webp" width="372" alt="Freeze Frame: first in the Mistral track at Cottage Clásico. Watch the demo" /></a>
 </p>
 <p align="center"><sub><b>Canary</b>: <a href="https://github.com/Ibad-10/canary">code</a>, <a href="https://canary-eight-murex.vercel.app">live app</a> &nbsp;&nbsp; <b>Freeze Frame</b>: <a href="https://github.com/Ibad-10/freeze-frame">code</a>, <a href="https://freezeframe-live.vercel.app">live app</a> (sample data in preview)</sub></p>
 
@@ -43,6 +43,22 @@
 - 🛠 [Pegboard](https://getpegboard.co.uk): chores and pocket money for families, in production
 
 </details>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h-moments-light.svg" />
+  <img src="assets/ui/h-moments-dark.svg" width="300" alt="Moments" />
+</picture>
+</p>
+
+<p align="center">
+<img src="assets/moments/canary.webp" width="372" alt="Group photo at the Grok Bot Real Estate Hackathon" />
+<img src="assets/moments/mubit.webp" width="372" alt="Mubit Night Shift" />
+</p>
+<p align="center">
+<img src="assets/moments/stage.webp" width="372" alt="Ibad at a hackathon" />
+<img src="assets/moments/robot.webp" width="372" alt="Object-retrieving robot in action" />
+</p>
 
 <p align="center">
 <picture>

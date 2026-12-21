@@ -43,12 +43,12 @@ def text(value, cx, y, size, font, fill):
 
 
 cards = ""
-for i, ((big, small), colour) in enumerate(zip(items, ("#4f9dff", "#3de0d0", "#ffba49"))):
+for i, ((big, small), colour) in enumerate(zip(items, ("#f0f4fc", "#f0f4fc", "#f0f4fc"))):
     x = i * 408
     cards += (
-        f'<rect x="{x + 2}" y="2" width="380" height="196" rx="28" fill="#0a0e1f" stroke="{colour}" stroke-width="4"/>'
+        f'<rect x="{x + 2}" y="2" width="380" height="196" rx="28" fill="#0d1117" stroke="#3d444d" stroke-width="3"/>'
         + text(big, x + 192, 112, 82, "sora800", colour)
-        + text(small, x + 192, 162, 34, "manrope700", "#b7c0dc")
+        + text(small, x + 192, 162, 34, "manrope700", "#8b949e")
     )
 os.makedirs("dist", exist_ok=True)
 with open("dist/stats.svg", "w", encoding="utf-8") as f:

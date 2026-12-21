@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/ui/hero-mobile.svg" />
-  <img src="assets/ui/hero.svg" width="100%" alt="Ibad Ullah Zuberi. AI agents, embedded systems and full-stack products. 9 hackathon wins." />
+  <source media="(max-width: 600px)" srcset="assets/ui/hero-mobile-v2.svg" />
+  <img src="assets/ui/hero-v2.svg" width="100%" alt="Ibad Ullah Zuberi. AI agents, embedded systems and full-stack products. 9 hackathon wins." />
 </picture>
 
 <p align="center">
@@ -13,34 +13,24 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h-work-light.svg" />
-  <img src="assets/ui/h-work-dark.svg" width="300" alt="Selected work" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h2-work-light.svg" />
+  <img src="assets/ui/h2-work-dark.svg" width="300" alt="Selected work" />
 </picture>
 </p>
 
 <p align="center">
-<a href="https://canary-eight-murex.vercel.app"><img src="assets/cards/canary-v2.webp" width="372" alt="Canary: spots property loans about to breach. Open the live site" /></a>
-<a href="https://freezeframe-live.vercel.app"><img src="assets/cards/freeze-frame-v2.webp" width="372" alt="Freeze Frame: first in the Mistral track at Cottage Clásico. Open the live site" /></a>
+<a href="https://canary-eight-murex.vercel.app"><img src="assets/cards/canary-v3.webp" width="344" alt="Canary: spots property loans about to breach" /></a>
+<a href="https://freezeframe-live.vercel.app"><img src="assets/cards/freeze-frame-v3.webp" width="344" alt="Freeze Frame: first in the Mistral track at Cottage Clásico" /></a>
+<br/>
+<a href="https://canary-eight-murex.vercel.app"><img src="assets/ui/s-canary-name.svg" width="105" alt="Canary" /></a><a href="https://canary-eight-murex.vercel.app"><img src="assets/ui/s-canary-site.svg" width="83" alt="Canary website" /></a><a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><img src="assets/ui/s-canary-demo.svg" width="78" alt="Canary demo video" /></a><a href="https://github.com/Ibad-10/canary"><img src="assets/ui/s-canary-code.svg" width="78" alt="Canary code" /></a>
+<a href="https://freezeframe-live.vercel.app"><img src="assets/ui/s-freeze-name.svg" width="105" alt="Freeze Frame" /></a><a href="https://freezeframe-live.vercel.app"><img src="assets/ui/s-freeze-site.svg" width="83" alt="Freeze Frame website" /></a><a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><img src="assets/ui/s-freeze-demo.svg" width="78" alt="Freeze Frame demo video" /></a><a href="https://github.com/Ibad-10/freeze-frame"><img src="assets/ui/s-freeze-code.svg" width="78" alt="Freeze Frame code" /></a>
 </p>
 <p align="center">
-<a href="https://canary-eight-murex.vercel.app"><img src="assets/ui/l-canary-site.svg" width="112" alt="Canary website" /></a>
-<a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><img src="assets/ui/l-canary-demo.svg" width="112" alt="Canary demo video" /></a>
-<a href="https://github.com/Ibad-10/canary"><img src="assets/ui/l-canary-code.svg" width="112" alt="Canary code" /></a>
-<a href="https://freezeframe-live.vercel.app"><img src="assets/ui/l-freeze-site.svg" width="112" alt="Freeze Frame website" /></a>
-<a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><img src="assets/ui/l-freeze-demo.svg" width="112" alt="Freeze Frame demo video" /></a>
-<a href="https://github.com/Ibad-10/freeze-frame"><img src="assets/ui/l-freeze-code.svg" width="112" alt="Freeze Frame code" /></a>
-</p>
-
-<p align="center">
-<a href="https://chainsentinel-nine.vercel.app"><img src="assets/cards/chainsentinel-v2.webp" width="372" alt="ChainSentinel: traces wallets and flags money laundering. Open the live site" /></a>
-<a href="https://doodle-derby-six.vercel.app"><img src="assets/cards/doodle-derby.webp" width="372" alt="Doodle Derby: draw a creature, train it, race it. Open the live site" /></a>
-</p>
-<p align="center">
-<a href="https://chainsentinel-nine.vercel.app"><img src="assets/ui/l-chain-site.svg" width="112" alt="ChainSentinel website" /></a>
-<a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><img src="assets/ui/l-chain-demo.svg" width="112" alt="ChainSentinel demo video" /></a>
-<a href="https://github.com/Ibad-10/Chainsentinel"><img src="assets/ui/l-chain-code.svg" width="112" alt="ChainSentinel code" /></a>
-<a href="https://doodle-derby-six.vercel.app"><img src="assets/ui/l-doodle-site.svg" width="168" alt="Doodle Derby website" /></a>
-<a href="https://github.com/Ibad-10/doodle-derby"><img src="assets/ui/l-doodle-code.svg" width="168" alt="Doodle Derby code" /></a>
+<a href="https://chainsentinel-nine.vercel.app"><img src="assets/cards/chainsentinel-v3.webp" width="344" alt="ChainSentinel: traces wallets and flags money laundering" /></a>
+<a href="https://doodle-derby-six.vercel.app"><img src="assets/cards/doodle-derby-v3.webp" width="344" alt="Doodle Derby: draw a creature, train it, race it" /></a>
+<br/>
+<a href="https://chainsentinel-nine.vercel.app"><img src="assets/ui/s-chain-name.svg" width="105" alt="ChainSentinel" /></a><a href="https://chainsentinel-nine.vercel.app"><img src="assets/ui/s-chain-site.svg" width="83" alt="ChainSentinel website" /></a><a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><img src="assets/ui/s-chain-demo.svg" width="78" alt="ChainSentinel demo video" /></a><a href="https://github.com/Ibad-10/Chainsentinel"><img src="assets/ui/s-chain-code.svg" width="78" alt="ChainSentinel code" /></a>
+<a href="https://doodle-derby-six.vercel.app"><img src="assets/ui/s-doodle-name.svg" width="122" alt="Doodle Derby" /></a><a href="https://doodle-derby-six.vercel.app"><img src="assets/ui/s-doodle-site.svg" width="111" alt="Doodle Derby website" /></a><a href="https://github.com/Ibad-10/doodle-derby"><img src="assets/ui/s-doodle-code.svg" width="111" alt="Doodle Derby code" /></a>
 </p>
 
 <details>
@@ -59,8 +49,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h-toolbox-light.svg" />
-  <img src="assets/ui/h-toolbox-dark.svg" width="300" alt="Toolbox" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h2-toolbox-light.svg" />
+  <img src="assets/ui/h2-toolbox-dark.svg" width="300" alt="Toolbox" />
 </picture>
 </p>
 
@@ -95,8 +85,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h-github-light.svg" />
-  <img src="assets/ui/h-github-dark.svg" width="300" alt="On GitHub" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h2-github-light.svg" />
+  <img src="assets/ui/h2-github-dark.svg" width="300" alt="On GitHub" />
 </picture>
 </p>
 

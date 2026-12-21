@@ -53,4 +53,15 @@ for i, ((big, small), colour) in enumerate(zip(items, ("#f0f4fc", "#f0f4fc", "#f
 os.makedirs("dist", exist_ok=True)
 with open("dist/stats.svg", "w", encoding="utf-8") as f:
     f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">{cards}</svg>')
+# phone version: same cards on a narrower canvas, so the type stays readable
+cards = ""
+for i, (big, small) in enumerate(items):
+    x = i * 204
+    cards += (
+        f'<rect x="{x + 2}" y="2" width="188" height="176" rx="20" fill="#0d1117" stroke="#3d444d" stroke-width="3"/>'
+        + text(big, x + 96, 92, 68, "sora800", "#f0f4fc")
+        + text(small.replace("day best streak", "best streak"), x + 96, 142, 27, "manrope700", "#8b949e")
+    )
+with open("dist/stats-mobile.svg", "w", encoding="utf-8") as f:
+    f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180">{cards}</svg>')
 print(items)

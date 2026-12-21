@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-v3.svg" />
-  <img src="assets/banner-v3.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 9 hackathon podiums and awards." />
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-v4.svg" />
+  <img src="assets/banner-v4.svg" width="100%" alt="Ibad Ullah Zuberi: software, embedded systems and AI agents. 9 hackathon wins." />
 </picture>
 
 <p align="center">
@@ -13,39 +13,42 @@ Final-year Computer Systems Engineering student at Brunel, London. I like softwa
 
 ### Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/Ibad-10/canary">Canary</a></b><br/>
-Flags property loans likely to breach their terms.<br/>
-<sub>🥇 Grok Bot Real Estate Hackathon, solo</sub><br/>
-<sub><a href="https://canary-eight-murex.vercel.app">Live</a> · <a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4">Demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/Ibad-10/Chainsentinel">ChainSentinel</a></b><br/>
-Traces a crypto wallet and flags money laundering.<br/>
-<sub>🏆 Best use of Banyan Sapling, Mubit Night Shift</sub><br/>
-<sub><a href="https://chainsentinel-nine.vercel.app">Live</a> · <a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4">Demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/Ibad-10/passage">Passage</a></b><br/>
-Export checks for defence and dual-use goods.<br/>
-<sub>🥈 The PROBLEM day</sub><br/>
-<sub><a href="https://passage-gamma.vercel.app">Live</a></sub>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://getpegboard.co.uk">Pegboard</a></b><br/>
-Chores and pocket money for families.<br/>
-<sub>In production</sub><br/>
-<sub><a href="https://getpegboard.co.uk">Live</a></sub>
-</td>
-</tr>
-</table>
+<sub>Tap a preview to see more.</sub>
+
+#### [Canary](https://github.com/Ibad-10/canary) &nbsp;·&nbsp; 🥇 Grok Bot Real Estate Hackathon, solo
+
+Flags property loans likely to breach their terms.
+
+<a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><img src="assets/demos/canary.gif" width="100%" alt="Canary demo" /></a>
+
+<sub>▶ <a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><b>Watch the demo</b></a> &nbsp;·&nbsp; <a href="https://canary-eight-murex.vercel.app"><b>Try it live</b></a></sub>
+
+#### [Freeze Frame](https://github.com/Ibad-10/freeze-frame) &nbsp;·&nbsp; 🥇 Mubit track, Cottage Clásico '26
+
+Freezes a football moment and explains it while the match is on.
+
+<a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><img src="assets/demos/freeze-frame.gif" width="100%" alt="Freeze Frame demo" /></a>
+
+<sub>▶ <a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><b>Watch the demo</b></a> &nbsp;·&nbsp; <a href="https://freezeframe-live.vercel.app"><b>Try it live</b></a> &nbsp;·&nbsp; preview uses sample match data</sub>
+
+#### [ChainSentinel](https://github.com/Ibad-10/Chainsentinel) &nbsp;·&nbsp; 🏆 Best use of Banyan Sapling, Mubit Night Shift
+
+Traces a crypto wallet and flags money laundering.
+
+<a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><img src="assets/chainsentinel-demo.gif" width="100%" alt="ChainSentinel demo" /></a>
+
+<sub>▶ <a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><b>Watch the demo</b></a> &nbsp;·&nbsp; <a href="https://chainsentinel-nine.vercel.app"><b>Try it live</b></a></sub>
+
+#### [Doodle Derby](https://github.com/Ibad-10/doodle-derby) &nbsp;·&nbsp; Pre-Christmas Hack, Imperial College London
+
+Draw a creature, an AI coach teaches it to walk, then race it.
+
+<a href="https://doodle-derby-six.vercel.app"><img src="assets/demos/doodle-derby.gif" width="100%" alt="Doodle Derby demo" /></a>
+
+<sub>▶ <a href="https://doodle-derby-six.vercel.app"><b>Try it live</b></a></sub>
 
 <details>
-<summary><b>More hackathon builds</b></summary>
+<summary><b>➜ More builds</b></summary>
 <br/>
 
 - 🥇 [Hack the Wallet](https://github.com/Sahid-m/HackTheWallet): talk an AI into returning locked crypto (Encode AI London)
@@ -53,55 +56,47 @@ Chores and pocket money for families.<br/>
 - 🥉 [LuffaBot](https://github.com/Sahid-m/luffa-ai-bot): chat agent for group votes and images (Brunel Hack 25)
 - 🥉 [Foodo-Baggins](https://github.com/Sahid-m/foodo_baggins): nutrition from meal photos (Royal Hackaway v8)
 - 🥉 Quickie: team project at Alfred (private repo)
-- 🏆 Morale track winner at a hackathon in December 2026
+- 🥈 [Passage](https://github.com/Ibad-10/passage): export checks for defence and dual-use goods (The PROBLEM day)
+- 🛠 [Pegboard](https://getpegboard.co.uk): chores and pocket money for families, in production
 
 </details>
 
 ### Toolbox
 
-<sub>Tap a group to open it.</sub>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/toolbox-mobile-v1.svg" />
+  <img src="assets/toolbox-v1.svg" width="100%" alt="Toolbox: AI, web, embedded, controls and cloud tools" />
+</picture>
+
+<sub>Tap a group for the full list.</sub>
 
 <details>
-<summary><b>Top 10</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-<img src="https://img.shields.io/badge/Raspberry_Pi-000000?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</details>
-<details>
-<summary><b>Web and apps</b></summary>
+<summary><b>➜ Web and apps</b></summary>
 <br/>
 <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Tailwind</kbd> <kbd>Node.js</kbd> <kbd>FastAPI</kbd> <kbd>Supabase</kbd> <kbd>PostgreSQL</kbd> <kbd>MongoDB</kbd> <kbd>Clerk</kbd> <kbd>Resend</kbd> <kbd>Vercel</kbd>
 </details>
 <details>
-<summary><b>AI and agents</b></summary>
+<summary><b>➜ AI and agents</b></summary>
 <br/>
 <kbd>Python</kbd> <kbd>LangChain</kbd> <kbd>LangGraph</kbd> <kbd>Gemini</kbd> <kbd>Microsoft Copilot</kbd> <kbd>Power Automate</kbd>
 </details>
 <details>
-<summary><b>Languages</b></summary>
+<summary><b>➜ Languages</b></summary>
 <br/>
 <kbd>Python</kbd> <kbd>C</kbd> <kbd>C++</kbd> <kbd>Java</kbd> <kbd>Rust</kbd> <kbd>Solidity</kbd> <kbd>SQL</kbd> <kbd>MATLAB</kbd> <kbd>PIC assembly</kbd>
 </details>
 <details>
-<summary><b>Embedded and electronics</b></summary>
+<summary><b>➜ Embedded and electronics</b></summary>
 <br/>
 <kbd>Arduino</kbd> <kbd>Raspberry Pi</kbd> <kbd>Pi Pico</kbd> <kbd>PIC16F18877</kbd> <kbd>XC8</kbd> <kbd>Verilog</kbd> <kbd>Quartus</kbd> <kbd>MPLAB X</kbd> <kbd>PSPICE/OrCAD</kbd> <kbd>Fusion 360</kbd>
 </details>
 <details>
-<summary><b>Controls and industrial</b></summary>
+<summary><b>➜ Controls and industrial</b></summary>
 <br/>
 <kbd>Siemens TIA Portal</kbd> <kbd>WAGO e!COCKPIT</kbd> <kbd>PLC ladder logic</kbd> <kbd>LabVIEW</kbd> <kbd>Oracle APEX</kbd> <kbd>SAP Analytics Cloud</kbd>
 </details>
 <details>
-<summary><b>Cloud, tools and 3D</b></summary>
+<summary><b>➜ Cloud, tools and 3D</b></summary>
 <br/>
 <kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Linux</kbd> <kbd>Azure</kbd> <kbd>Jira</kbd> <kbd>VS Code</kbd> <kbd>Blender</kbd> <kbd>Three.js</kbd>
 </details>

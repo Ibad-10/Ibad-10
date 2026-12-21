@@ -1,4 +1,4 @@
-"""Write a small black and white summary of the last year of contributions."""
+"""Write a small summary card of the last year of contributions."""
 import json
 import os
 import urllib.request
@@ -25,17 +25,32 @@ items = [
     (str(sum(1 for n in days if n)), "active days"),
     (str(longest), "day best streak"),
 ]
-text = "".join(
-    f'<text x="{x}" y="42" font-size="30" font-weight="700" fill="#fff">{big}</text>'
-    f'<text x="{x}" y="66" font-size="14" fill="#a0a0a0">{small}</text>'
-    for x, (big, small) in zip((75, 220, 365), items)
-)
+with open(os.path.join(os.path.dirname(__file__), "glyphs.json"), encoding="utf-8") as f:
+    FONTS = json.load(f)
+
+
+def text(value, cx, y, size, font, fill):
+    face = FONTS[font]
+    k = size / face["upm"]
+    x = cx - sum(face["g"][c][0] for c in value) * k / 2
+    out = ""
+    for c in value:
+        width, d = face["g"][c]
+        if d:
+            out += f'<path transform="translate({x:.1f} {y}) scale({k:.5f} {-k:.5f})" d="{d}" fill="{fill}"/>'
+        x += width * k
+    return out
+
+
+cards = ""
+for i, ((big, small), colour) in enumerate(zip(items, ("#4f9dff", "#3de0d0", "#ffba49"))):
+    x = i * 408
+    cards += (
+        f'<rect x="{x + 2}" y="2" width="380" height="196" rx="28" fill="#0a0e1f" stroke="{colour}" stroke-width="4"/>'
+        + text(big, x + 192, 112, 82, "sora800", colour)
+        + text(small, x + 192, 162, 34, "manrope700", "#b7c0dc")
+    )
 os.makedirs("dist", exist_ok=True)
 with open("dist/stats.svg", "w", encoding="utf-8") as f:
-    f.write(
-        '<svg xmlns="http://www.w3.org/2000/svg" width="440" height="86" viewBox="0 0 440 86" '
-        'text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">'
-        '<rect x=".5" y=".5" width="439" height="85" rx="10" fill="#0a0a0a" stroke="#333"/>'
-        f"{text}</svg>"
-    )
+    f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">{cards}</svg>')
 print(items)

@@ -1,12 +1,12 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/ui/banner-mobile.svg" />
-  <img src="assets/ui/banner.svg" width="100%" alt="Ibad Ullah Zuberi. AI agents, hardware and fast demos. 9 hackathon wins." />
+  <source media="(max-width: 600px)" srcset="assets/ui/hero-mobile.svg" />
+  <img src="assets/ui/hero.svg" width="100%" alt="Ibad Ullah Zuberi. AI agents, embedded systems and full-stack products. 9 hackathon wins." />
 </picture>
 
 <p align="center">
-<a href="https://ibad-portfolio-three.vercel.app"><img src="assets/ui/b-portfolio.svg" width="150" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/ibad-ullah-zuberi"><img src="assets/ui/b-linkedin.svg" width="150" alt="LinkedIn" /></a>
-<a href="https://x.com/Ibad_10_"><img src="assets/ui/b-x.svg" width="150" alt="X" /></a>
+<a href="https://ibad-portfolio-three.vercel.app"><img src="assets/ui/btn-portfolio.svg" width="160" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/ibad-ullah-zuberi"><img src="assets/ui/btn-linkedin.svg" width="160" alt="LinkedIn" /></a>
+<a href="https://x.com/Ibad_10_"><img src="assets/ui/btn-x.svg" width="160" alt="Follow on X" /></a>
 </p>
 
 <p align="center">Final-year Computer Systems Engineering student at Brunel, London.<br/>I like software that meets the physical world, from AI agents to microcontrollers.</p>
@@ -19,16 +19,29 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><img src="assets/cards/canary.webp" width="372" alt="Canary: spots property loans about to breach. Watch the demo" /></a>
-<a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><img src="assets/cards/freeze-frame-v2.webp" width="372" alt="Freeze Frame: first in the Mistral track at Cottage Clásico. Watch the demo" /></a>
+<a href="https://canary-eight-murex.vercel.app"><img src="assets/cards/canary-v2.webp" width="372" alt="Canary: spots property loans about to breach. Open the live site" /></a>
+<a href="https://freezeframe-live.vercel.app"><img src="assets/cards/freeze-frame-v2.webp" width="372" alt="Freeze Frame: first in the Mistral track at Cottage Clásico. Open the live site" /></a>
 </p>
-<p align="center"><sub><b>Canary</b>: <a href="https://github.com/Ibad-10/canary">code</a>, <a href="https://canary-eight-murex.vercel.app">live app</a> &nbsp;&nbsp; <b>Freeze Frame</b>: <a href="https://github.com/Ibad-10/freeze-frame">code</a>, <a href="https://freezeframe-live.vercel.app">live app</a> (sample data in preview)</sub></p>
+<p align="center">
+<a href="https://canary-eight-murex.vercel.app"><img src="assets/ui/l-canary-site.svg" width="112" alt="Canary website" /></a>
+<a href="https://github.com/Ibad-10/canary/blob/main/docs/media/canary-demo-v2.mp4"><img src="assets/ui/l-canary-demo.svg" width="112" alt="Canary demo video" /></a>
+<a href="https://github.com/Ibad-10/canary"><img src="assets/ui/l-canary-code.svg" width="112" alt="Canary code" /></a>
+<a href="https://freezeframe-live.vercel.app"><img src="assets/ui/l-freeze-site.svg" width="112" alt="Freeze Frame website" /></a>
+<a href="https://github.com/Ibad-10/Ibad-10/blob/main/assets/demos/freeze-frame.mp4"><img src="assets/ui/l-freeze-demo.svg" width="112" alt="Freeze Frame demo video" /></a>
+<a href="https://github.com/Ibad-10/freeze-frame"><img src="assets/ui/l-freeze-code.svg" width="112" alt="Freeze Frame code" /></a>
+</p>
 
 <p align="center">
-<a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><img src="assets/cards/chainsentinel.webp" width="372" alt="ChainSentinel: traces wallets and flags money laundering. Watch the demo" /></a>
-<a href="https://doodle-derby-six.vercel.app"><img src="assets/cards/doodle-derby.webp" width="372" alt="Doodle Derby: draw a creature, train it, race it. Play it" /></a>
+<a href="https://chainsentinel-nine.vercel.app"><img src="assets/cards/chainsentinel-v2.webp" width="372" alt="ChainSentinel: traces wallets and flags money laundering. Open the live site" /></a>
+<a href="https://doodle-derby-six.vercel.app"><img src="assets/cards/doodle-derby.webp" width="372" alt="Doodle Derby: draw a creature, train it, race it. Open the live site" /></a>
 </p>
-<p align="center"><sub><b>ChainSentinel</b>: <a href="https://github.com/Ibad-10/Chainsentinel">code</a>, <a href="https://chainsentinel-nine.vercel.app">live app</a> &nbsp;&nbsp; <b>Doodle Derby</b>: <a href="https://github.com/Ibad-10/doodle-derby">code</a>, <a href="https://doodle-derby-six.vercel.app">live app</a></sub></p>
+<p align="center">
+<a href="https://chainsentinel-nine.vercel.app"><img src="assets/ui/l-chain-site.svg" width="112" alt="ChainSentinel website" /></a>
+<a href="https://github.com/Ibad-10/Chainsentinel/blob/main/docs/demo_silent.mp4"><img src="assets/ui/l-chain-demo.svg" width="112" alt="ChainSentinel demo video" /></a>
+<a href="https://github.com/Ibad-10/Chainsentinel"><img src="assets/ui/l-chain-code.svg" width="112" alt="ChainSentinel code" /></a>
+<a href="https://doodle-derby-six.vercel.app"><img src="assets/ui/l-doodle-site.svg" width="168" alt="Doodle Derby website" /></a>
+<a href="https://github.com/Ibad-10/doodle-derby"><img src="assets/ui/l-doodle-code.svg" width="168" alt="Doodle Derby code" /></a>
+</p>
 
 <details>
 <summary><b>More builds</b></summary>
@@ -43,22 +56,6 @@
 - 🛠 [Pegboard](https://getpegboard.co.uk): chores and pocket money for families, in production
 
 </details>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/ui/h-moments-light.svg" />
-  <img src="assets/ui/h-moments-dark.svg" width="300" alt="Moments" />
-</picture>
-</p>
-
-<p align="center">
-<img src="assets/moments/canary.webp" width="372" alt="Group photo at the Grok Bot Real Estate Hackathon" />
-<img src="assets/moments/mubit.webp" width="372" alt="Mubit Night Shift" />
-</p>
-<p align="center">
-<img src="assets/moments/stage.webp" width="372" alt="Ibad at a hackathon" />
-<img src="assets/moments/robot.webp" width="372" alt="Object-retrieving robot in action" />
-</p>
 
 <p align="center">
 <picture>
@@ -103,7 +100,7 @@
 </picture>
 </p>
 
-<p align="center"><sub>My last 12 months, then the same graph played as Pac-Man. Rebuilt every night.</sub></p>
+<p align="center">My last 12 months, then the same graph played as Pac-Man. Rebuilt every night.</p>
 
 <p align="center"><img width="100%" alt="GitHub contributions, active days and longest streak for the last 12 months" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/stats.svg" /></p>
 

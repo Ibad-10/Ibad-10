@@ -94,9 +94,9 @@
 </picture>
 </p>
 
-<p align="center">My last 12 months, then the same graph played as Pac-Man. Rebuilt every hour.</p>
+<p align="center">My last 12 months as an arcade score card, then the graph played as Pac-Man. Rebuilt every hour.</p>
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/stats-mobile.svg" /><img width="100%" alt="GitHub contributions, active days and longest streak for the last 12 months" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/stats.svg" /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/arcade-mobile.svg" /><img width="100%" alt="GitHub contributions, active days and longest streak for the last 12 months" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/arcade.svg" /></picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph.svg" />

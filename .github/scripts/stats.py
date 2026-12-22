@@ -80,7 +80,8 @@ def chase(width, y, months, dur=12):
         eaten = 0.5 * (x - start) / (end - start)
         out += step(f'<circle cx="{x:.0f}" cy="{y}" r="{radius:.1f}" fill="#ffb897" shape-rendering="auto"/>',
                     [(0, 1), (eaten, 0)], dur)
-        out += T(name, x, y + 46, 2 if width < 700 else 3, Y if value == top else M, "m")
+        # phones get initials, so the months stay readable
+        out += T(name[0] if width < 700 else name, x, y + 46, 4 if width < 700 else 3, Y if value == top else M, "m")
     out += step(blink(f'<circle cx="{end}" cy="{y}" r="13" fill="#ffb897" shape-rendering="auto"/>', 0.4),
                 [(0, 1), (0.5, 0)], dur)
     # first half: ghosts chase Pac-Man to the right

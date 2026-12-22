@@ -99,12 +99,8 @@
 <p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/stats-mobile.svg" /><img width="100%" alt="GitHub contributions, active days and longest streak for the last 12 months" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/stats.svg" /></picture></p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-a.svg" />
-  <img width="100%" alt="Pac-Man eating my contribution graph, first half of the year" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-a-dark.svg" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-b.svg" />
-  <img width="100%" alt="Pac-Man eating my contribution graph, last six months" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-b-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph.svg" />
+  <img width="100%" alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph-dark.svg" />
 </picture>
 
 <p align="center">

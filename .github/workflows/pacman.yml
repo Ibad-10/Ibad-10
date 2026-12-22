@@ -1,7 +1,7 @@
 name: Pac-Man contribution graph
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,6 +15,7 @@ jobs:
       - uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
+      - run: python3 .github/scripts/split_pacman.py
       - run: python3 .github/scripts/stats.py
         env:
           GITHUB_USER: ${{ github.repository_owner }}

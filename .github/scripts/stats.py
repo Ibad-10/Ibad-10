@@ -67,45 +67,6 @@ def ghost(fill, scared=False):
     return body + f'fill="{fill}"/>' + eyes
 
 
-def chase(width, y, months, dur=12):
-    """Pac-Man eats one dot per month, grabs the power pellet, then turns on the ghosts."""
-    end = width - 45
-    start = -40
-    out = f'<path d="M24 {y - 34}H{width - 24}M24 {y + 34}H{width - 24}" stroke="#2121de" stroke-width="4"/>'
-    top = max(v for _, v in months) or 1
-    first, last = 55, end - 55
-    for i, (name, value) in enumerate(months):
-        x = first + i * (last - first) / (len(months) - 1)
-        radius = 3 + 9 * (value / top) ** 0.5
-        eaten = 0.5 * (x - start) / (end - start)
-        out += step(f'<circle cx="{x:.0f}" cy="{y}" r="{radius:.1f}" fill="#ffb897" shape-rendering="auto"/>',
-                    [(0, 1), (eaten, 0)], dur)
-        # phones get initials, so the months stay readable
-        out += T(name[0] if width < 700 else name, x, y + 46, 4 if width < 700 else 3, Y if value == top else M, "m")
-    out += step(blink(f'<circle cx="{end}" cy="{y}" r="13" fill="#ffb897" shape-rendering="auto"/>', 0.4),
-                [(0, 1), (0.5, 0)], dur)
-    # first half: ghosts chase Pac-Man to the right
-    out += step(move(pac(20), [start, end, end], [0, 0.5, 1], y, dur), [(0, 1), (0.5, 0)], dur)
-    span = end - start
-    for i, colour in enumerate((R, P, C, O)):
-        gap = 62 + 42 * i
-        out += step(move(ghost(colour), [start - gap, end - gap, end - gap], [0, 0.5, 1], y, dur),
-                    [(0, 1), (0.5, 0)], dur)
-    # second half: Pac-Man chases them back
-    back = span + 220
-    out += step(move(pac(20, True), [end, end, end - back], [0, 0.5, 1], y, dur), [(0, 0), (0.5, 1)], dur)
-    for i, points in enumerate(("200", "400", "800", "1600")):
-        gap = 62 + 42 * i
-        u = gap / (0.45 * back)
-        caught = 0.5 + 0.5 * u
-        x0 = end - gap
-        out += step(move(ghost("", True), [x0, x0, x0 - 0.55 * back], [0, 0.5, 1], y, dur),
-                    [(0, 0), (0.5, 1), (caught, 0)], dur)
-        out += step(T(points, x0 - 0.55 * back * u, y - 8, 3, C, "m"),
-                    [(0, 0), (caught, 1), (min(caught + 0.07, 0.999), 0)], dur)
-    return out
-
-
 def flame(x, y, k):
     return (f'<g transform="translate({x} {y}) scale({k})" shape-rendering="auto"><g>'
             '<path fill="#ff7a18" d="M0 0C-24 -8 -18 -38 0 -62C2 -40 26 -38 20 -16C18 -4 10 0 0 0Z"/>'
@@ -118,7 +79,7 @@ def frame(width, height, body):
     stars = "".join(
         f'<rect x="{(i * 137) % (width - 60) + 30}" y="{(i * 71) % int(height * .6) + 20}" width="3" height="3" fill="#fff" opacity=".1">'
         f'<animate attributeName="opacity" values=".1;.8;.1" dur="{2 + i % 4}s" begin="{(i % 7) * .4}s" repeatCount="indefinite"/></rect>'
-        for i in range(34))
+        for i in range(18))
     border = (f'<rect x="8" y="8" width="{width - 16}" height="{height - 16}" rx="14" fill="none" stroke="#2121de" stroke-width="6"/>'
               f'<rect x="8" y="8" width="{width - 16}" height="{height - 16}" rx="14" fill="none" stroke="{Y}" stroke-width="6" '
               'stroke-dasharray="4 28" stroke-linecap="round" shape-rendering="auto">'
@@ -142,58 +103,76 @@ def summarise(days):
         if not n:
             break
         streak += 1
-    months = {}
+    months, lively = {}, {}
     for d, n in days:
         months[d[:7]] = months.get(d[:7], 0) + n
+        lively[d[:7]] = lively.get(d[:7], 0) + bool(n)
     keys = sorted(months)[-12:]
-    names = [(dt.date.fromisoformat(k + "-01").strftime("%b").upper(), months[k]) for k in keys]
+    names = [(dt.date.fromisoformat(k + "-01").strftime("%b").upper(), months[k], lively[k]) for k in keys]
     best_date, best_day = max(days, key=lambda x: x[1])
     return {"total": total, "active": sum(1 for _, n in days if n), "streak": streak, "best_streak": best_streak, "months": names,
-            "month": names[-1][1], "month_name": names[-1][0], "best_day": best_day,
+            "best_day": best_day,
             "best_date": dt.date.fromisoformat(best_date).strftime("%d %b").upper(), "year": days[-1][0][:4]}
 
 
+def lane(width, y, dur=8):
+    """A small Pac-Man eating pellets along the divider."""
+    out = ""
+    for i in range(1, 24):
+        x = i * width / 24
+        out += step(f'<circle cx="{x:.0f}" cy="{y}" r="4" fill="#ffb897" shape-rendering="auto"/>',
+                    [(0, 1), ((x + 30) / (width + 60), 0)], dur)
+    return out + move(pac(13), [-30, width + 30], [0, 1], y, dur)
+
+
+def month_chart(width, base, tall, months, phone):
+    """Every month side by side; a cursor steps through them and reads each one out."""
+    top = max(m[1] for m in months) or 1
+    count, dur = len(months), 1.5 * len(months)
+    left = 24 if phone else 40
+    col = (width - 2 * left) / count
+    out = ""
+    for i, (name, value, active) in enumerate(months):
+        cx = left + col * (i + 0.5)
+        h = max(4, tall * value / top)
+        bw = col * 0.55
+        out += (f'<rect x="{cx - bw / 2:.0f}" y="{base - h:.0f}" width="{bw:.0f}" height="{h:.0f}" fill="#2121de">'
+                f'<animate attributeName="height" from="0" to="{h:.0f}" dur="1.2s" fill="freeze"/>'
+                f'<animate attributeName="y" from="{base}" to="{base - h:.0f}" dur="1.2s" fill="freeze"/></rect>')
+        if not phone:
+            out += T(f"{value}", cx, base - h - 25, 3, W if value else M, "m")
+        out += T(name[0] if phone else name, cx, base + 12, 4 if phone else 3, M, "m")
+        # highlight and read-out take turns, starting from the current month
+        slot = (i + 1) % count
+        a, z = slot / count, (slot + 1) / count
+        pairs = [(0, 1), (z, 0)] if slot == 0 else [(0, 0), (a, 1)] + ([(z, 0)] if z < 1 else [])
+        lit = (f'<rect x="{cx - bw / 2:.0f}" y="{base - h:.0f}" width="{bw:.0f}" height="{h:.0f}" fill="{Y}"/>'
+               + T(name[0] if phone else name, cx, base + 12, 4 if phone else 3, Y, "m"))
+        days = "DAY" if active == 1 else "DAYS"
+        text = f"{name} - {value:,} IN {active} {days}" if value else f"{name} - NOTHING YET"
+        lit += T(text, width / 2, base + (58 if phone else 46), 4 if phone else 3, Y, "m")
+        out += step(lit, pairs, dur)
+    return out
+
+
 def draw(s, phone):
-    width, height = (600, 1000) if phone else (1000, 690)
-    mid = width / 2
-    level, xp = s["total"] // 100, s["total"] % 100
-    record = s["streak"] > 1 and s["streak"] >= s["best_streak"]
-    note = "NEW RECORD" if record else f'BEST {s["best_streak"]}'
-    small, label = (4, 3) if phone else (4, 3)
-    b = T("1UP", 40, 36, small, R) + blink(T("HI-SCORE", mid, 36, small, R, "m")) + T(s["year"], width - 40, 36, small, R, "r")
-    b += odometer(s["total"], mid, 90, 17 if phone else 15, W)
-    b += T("CONTRIBUTIONS", mid, 225 if phone else 210, 4, M, "m")
-    # level bar
-    top = 275 if phone else 258
-    left, size = (40, 520) if phone else (240, 520)
-    b += T(f"LEVEL {level}", mid, top, 4, Y, "m")
-    cell = size / 20
-    for i in range(20):
-        x = left + i * cell
-        b += f'<rect x="{x:.0f}" y="{top + 40}" width="{cell - 5:.0f}" height="18" fill="#1b1f33"/>'
-        if i < round(xp / 5):
-            b += step(f'<rect x="{x:.0f}" y="{top + 40}" width="{cell - 5:.0f}" height="18" fill="{Y}"/>',
-                      [(0, 0), (0.22 + i * 0.012, 1)], 12)
-    b += T(f"{100 - xp} TO LEVEL {level + 1}", mid, top + 72, 3, M, "m")
-    stats = [(str(s["streak"]), "DAY STREAK", note, Y), (str(s["month"]), f'IN {s["month_name"]}', "THIS MONTH", C),
-             (str(s["best_day"]), "BEST DAY", s["best_date"], P),
-             (str(s["active"]), "ACTIVE DAYS", "IN A YEAR", G)]
-    for i, (value, name, extra, colour) in enumerate(stats):
+    width, height = (600, 530) if phone else (1000, 378)
+    best = s["best_streak"]
+    record = s["streak"] > 1 and s["streak"] >= best
+    stats = [(f'{s["total"]:,}', "CONTRIBUTIONS", W), (str(s["streak"]), "DAY STREAK", Y),
+             (str(s["best_day"]), "BEST DAY", P), (str(s["active"]), "ACTIVE DAYS", G)]
+    b = ""
+    for i, (value, name, colour) in enumerate(stats):
         if phone:
-            y = 405 + i * 100
-            b += T(value, 250, y, 9, colour, "r") + T(name, 290, y + 6, 4, W)
-            extra_svg = T(extra, 290, y + 42, 3, colour)
-            if i == 0:
-                b += flame(62, y + 60, 1)
+            x, y = 150 + (i % 2) * 300, 34 + (i // 2) * 105
         else:
-            x = 140 + i * 240
-            y = 378
-            b += T(value, x, y, 9, colour, "m") + T(name, x, y + 86, 3, W, "m")
-            extra_svg = T(extra, x, y + 118, 3, colour, "m")
-            if i == 0:
-                b += flame(x - 88, y + 62, .85)
-        b += blink(extra_svg) if (i == 0 and record) else extra_svg
-    b += chase(width, 890 if phone else 590, s["months"])
+            x, y = 140 + i * 240, 34
+        b += odometer(s["total"], x, y, 8, colour) if i == 0 else T(value, x, y, 8, colour, "m")
+        b += T(name, x, y + 68, 3, M, "m")
+        if i == 1:
+            b += flame(x - (80 if not phone else 92), y + 54, 0.75)
+    b += lane(width, 265 if phone else 140)
+    b += month_chart(width, 410 if phone else 280, 90, s["months"], phone)
     return frame(width, height, b)
 
 

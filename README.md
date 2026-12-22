@@ -94,14 +94,9 @@
 </picture>
 </p>
 
-<p align="center">My last 12 months month by month, then the same graph played as Pac-Man. Rebuilt every hour.</p>
+<p align="center">My last 12 months, played as Pac-Man. Rebuilt every hour.</p>
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/arcade-mobile.svg" /><img width="100%" alt="GitHub contributions, active days and longest streak for the last 12 months" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/arcade.svg" /></picture></p>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph.svg" />
-  <img width="100%" alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/pacman-contribution-graph-dark.svg" />
-</picture>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/arcade-mobile.svg" /><img width="100%" alt="Contributions, day streak, best day and active days, with Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Ibad-10/Ibad-10/output/arcade.svg" /></picture></p>
 
 <p align="center">
 <picture>

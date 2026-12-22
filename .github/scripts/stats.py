@@ -1,4 +1,5 @@
 """Draw the arcade score card (desktop and phone) from the last year of contributions."""
+import re
 import datetime as dt
 import json
 import os
@@ -115,6 +116,74 @@ def summarise(days):
             "best_date": dt.date.fromisoformat(best_date).strftime("%d %b").upper(), "year": days[-1][0][:4]}
 
 
+# the game ships in quiet GitHub colours; repaint it to match the card
+ARCADE = {"#0d1117": "#05060a", "#161b22": "#12163a", "#ffffff": "#3b3bff", "#8b949e": "#ffffff",
+          "#0e4429": "#00e5ff", "#006d32": "#39ff6a", "#26a641": "#ff4fd8", "#39d353": "#ff7a00"}
+
+
+def game(x, y, width):
+    """The Pac-Man contribution game, drawn as the screen of the same arcade machine."""
+    try:
+        svg = open("dist/pacman-contribution-graph-dark.svg").read()
+    except FileNotFoundError:
+        return ""
+    svg = re.sub("|".join(ARCADE), lambda m: ARCADE[m.group(0)], svg)
+    # thicker maze walls so they read at this size
+    svg = svg.replace('fill="#3b3bff"', 'fill="#3b3bff" stroke="#3b3bff" stroke-width="1.2"')
+    w, h = (float(v) for v in re.search(r'<svg width="(\d+)" height="(\d+)"', svg).groups())
+    return re.sub(r'<svg width="\d+" height="\d+"',
+                  f'<svg x="{x}" y="{y}" width="{width}" height="{width * h / w:.0f}" viewBox="0 0 {w:.0f} {h:.0f}"',
+                  svg, count=1)
+
+
+def flame(x, y, k):
+    return (f'<g transform="translate({x} {y}) scale({k})" shape-rendering="auto"><g>'
+            '<path fill="#ff7a18" d="M0 0C-24 -8 -18 -38 0 -62C2 -40 26 -38 20 -16C18 -4 10 0 0 0Z"/>'
+            '<path fill="#ffd800" d="M1 -3C-10 -7 -8 -20 2 -32C3 -20 14 -18 10 -8C8 -4 5 -3 1 -3Z"/>'
+            '<animateTransform attributeName="transform" type="scale" values="1 1;0.9 1.16;1.06 .9;1 1" '
+            'dur="0.5s" repeatCount="indefinite"/></g></g>')
+
+
+def frame(width, height, body):
+    stars = "".join(
+        f'<rect x="{(i * 137) % (width - 60) + 30}" y="{(i * 71) % int(height * .6) + 20}" width="3" height="3" fill="#fff" opacity=".1">'
+        f'<animate attributeName="opacity" values=".1;.8;.1" dur="{2 + i % 4}s" begin="{(i % 7) * .4}s" repeatCount="indefinite"/></rect>'
+        for i in range(18))
+    border = (f'<rect x="8" y="8" width="{width - 16}" height="{height - 16}" rx="14" fill="none" stroke="#2121de" stroke-width="6"/>'
+              f'<rect x="8" y="8" width="{width - 16}" height="{height - 16}" rx="14" fill="none" stroke="{Y}" stroke-width="6" '
+              'stroke-dasharray="4 28" stroke-linecap="round" shape-rendering="auto">'
+              '<animate attributeName="stroke-dashoffset" from="64" to="0" dur="1.2s" repeatCount="indefinite"/></rect>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
+            f'shape-rendering="crispEdges"><rect width="{width}" height="{height}" rx="16" fill="#05060a"/>{stars}{border}{body}</svg>')
+
+
+def summarise(days):
+    """days: [(date, count)] oldest first."""
+    total = sum(n for _, n in days)
+    best_streak = run = 0
+    for _, n in days:
+        run = run + 1 if n else 0
+        best_streak = max(best_streak, run)
+    counts = [n for _, n in days]
+    if counts and not counts[-1]:
+        counts = counts[:-1]  # today is not over yet
+    streak = 0
+    for n in reversed(counts):
+        if not n:
+            break
+        streak += 1
+    months, lively = {}, {}
+    for d, n in days:
+        months[d[:7]] = months.get(d[:7], 0) + n
+        lively[d[:7]] = lively.get(d[:7], 0) + bool(n)
+    keys = sorted(months)[-12:]
+    names = [(dt.date.fromisoformat(k + "-01").strftime("%b").upper(), months[k], lively[k]) for k in keys]
+    best_date, best_day = max(days, key=lambda x: x[1])
+    return {"total": total, "active": sum(1 for _, n in days if n), "streak": streak, "best_streak": best_streak, "months": names,
+            "best_day": best_day,
+            "best_date": dt.date.fromisoformat(best_date).strftime("%d %b").upper(), "year": days[-1][0][:4]}
+
+
 def lane(width, y, dur=8):
     """A small Pac-Man eating pellets along the divider."""
     out = ""
@@ -156,7 +225,7 @@ def month_chart(width, base, tall, months, phone):
 
 
 def draw(s, phone):
-    width, height = (600, 530) if phone else (1000, 378)
+    width, height = (600, 370) if phone else (1000, 318)
     best = s["best_streak"]
     record = s["streak"] > 1 and s["streak"] >= best
     stats = [(f'{s["total"]:,}', "CONTRIBUTIONS", W), (str(s["streak"]), "DAY STREAK", Y),
@@ -171,8 +240,7 @@ def draw(s, phone):
         b += T(name, x, y + 68, 3, M, "m")
         if i == 1:
             b += flame(x - (80 if not phone else 92), y + 54, 0.75)
-    b += lane(width, 265 if phone else 140)
-    b += month_chart(width, 410 if phone else 280, 90, s["months"], phone)
+    b += game(18, 255, 564) if phone else game(25, 142, 950)
     return frame(width, height, b)
 
 
